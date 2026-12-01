@@ -19,7 +19,6 @@ Checks: `npm run lint`, `npm run typecheck`, `npm test`, `npm run build` (writes
 
 ## Deploy (Cloudflare Pages)
 
-1. Connect the repo. Root directory: `applicant`. Build command: `npm run build`. Output directory: `out`.
-2. Add the variable `NEXT_PUBLIC_APPLY_URL` (the Airtable form link) under **Settings → Variables**.
+1. Connect the repo (Workers Builds). Root directory: `applicant`. Build command: `npm run build`. Deploy command: `npx wrangler deploy` (reads `wrangler.toml`; its `name` must match the Cloudflare project name).
+2. Add `NEXT_PUBLIC_APPLY_URL` (the Airtable form link) under **Settings → Build → Variables and secrets** (build variables, not runtime ones).
    It is baked in at build time, so redeploy after changing it. The build fails if it is missing.
-3. Set `NODE_VERSION` to `22` or newer.
