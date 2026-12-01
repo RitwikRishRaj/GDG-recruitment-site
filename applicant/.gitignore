@@ -1,0 +1,17 @@
+node_modules/
+.agents/
+.taste-skill/
+.next/
+out/
+build/
+dist/
+
+.env*
+!.env.example
+
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+*.csv
+*.dump
+*.backup
