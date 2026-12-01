@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Mail } from "lucide-react";
 import { ArrowCircle } from "@/components/arrow-circle";
 import { StudyMasthead } from "@/components/study-masthead";
@@ -6,6 +5,7 @@ import { Footer } from "@/components/footer";
 import { DeadlineCountdown } from "@/components/deadline-countdown";
 import { DomainSheet } from "@/components/domain-sheet";
 import { FrostedFolderLookbook } from "@/components/ui/frosted-folder-lookbook";
+import { applyUrl } from "@/content/apply";
 import { contact, deadline, domains, faq, folders, hero, important, process } from "@/content/recruitment";
 
 export default function HomePage() {
@@ -31,7 +31,7 @@ export default function HomePage() {
               <div className="study-cta-block">
                 <div className="study-notice"><span className="study-bang" aria-hidden="true">!</span><p>{hero.notice}</p></div>
                 <div className="study-cta-row">
-                  <Link className="study-cta study-primary" href="/apply">Apply now <ArrowCircle /></Link>
+                  <a className="study-cta study-primary" href={applyUrl} target="_blank" rel="noopener noreferrer">Apply now <ArrowCircle /></a>
                   <a className="study-cta study-secondary" href="#domains">See domains <ArrowCircle /></a>
                 </div>
                 <p className="study-hero-deadline"><span className="study-deadline-dot" aria-hidden="true" /><strong>Apply by {deadline.short}</strong></p>

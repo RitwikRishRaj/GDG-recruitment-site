@@ -208,14 +208,3 @@ export const faq = [
     a: "Results are announced on 12–13 December on the Results page and by email.",
   },
 ];
-
-export const years = ["1st year", "2nd year", "3rd year", "4th year", "5th year"];
-
-// Applicants must use this email domain.
-export const collegeEmailDomain = "kiit.ac.in";
-
-export const successSteps = [
-  "We’ve recorded your application. You can’t submit a second one with the same email.",
-  "Results are out on 12–13 December, on the Results page and in your KIIT inbox.",
-  "Follow GDG on Campus KIIT to hear about events in the meantime.",
-];

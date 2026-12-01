@@ -1,8 +1,8 @@
 // Server component: simple-icons is only read at build time, so none of it reaches the browser bundle.
 // Rendered as the content of one Frosted Folder Lookbook print; --ffl-tint comes from its folder.
 import Image from "next/image";
-import Link from "next/link";
 import * as icons from "simple-icons";
+import { applyUrl } from "@/content/apply";
 import type { Domain, Tool } from "@/content/recruitment";
 
 const bySlug = new Map(Object.values(icons).map((i) => [i.slug, i]));
@@ -51,7 +51,7 @@ export function DomainSheet({ domain }: { domain: Domain }) {
       <ul className="rec-sheet-chips" aria-label="Words you’ll hear">
         {domain.jargon.map((j) => <li key={j}>{j}</li>)}
       </ul>
-      <Link className="rec-sheet-link" href={`/apply?domain=${domain.id}`}>Apply<span className="sr-only"> for {domain.name}</span> →</Link>
+      <a className="rec-sheet-link" href={applyUrl} target="_blank" rel="noopener noreferrer">Apply<span className="sr-only"> for {domain.name}</span> →</a>
     </div>
   );
 }

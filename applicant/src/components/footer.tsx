@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { applyUrl } from "@/content/apply";
 
 export function Footer() {
   return (
@@ -11,9 +12,9 @@ export function Footer() {
         Run by students, open to every branch, free since 2017.
       </p>
       <p className="study-local-links">
-        <Link href="/apply">
+        <a href={applyUrl} target="_blank" rel="noopener noreferrer">
           Apply <ArrowUpRight aria-hidden="true" />
-        </Link>
+        </a>
         <Link href="/results">
           Results <ArrowUpRight aria-hidden="true" />
         </Link>

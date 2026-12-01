@@ -1,7 +1,8 @@
 import Link from "next/link";
+import { applyUrl } from "@/content/apply";
 
 type StudyMastheadProps = {
-  page: "home" | "apply" | "results";
+  page: "home" | "results";
 };
 
 export function StudyMasthead({ page }: StudyMastheadProps) {
@@ -25,7 +26,7 @@ export function StudyMasthead({ page }: StudyMastheadProps) {
       <nav className="study-nav" aria-label="Main navigation">
         <Link href="/#domains" className="study-nav-syllabus">Domains</Link>
         <Link href="/results" className="study-nav-milestone" aria-current={current("results")}>Results</Link>
-        <Link href="/apply" className="study-nav-whatsapp" aria-current={current("apply")}>Apply</Link>
+        <a href={applyUrl} className="study-nav-whatsapp" target="_blank" rel="noopener noreferrer">Apply</a>
       </nav>
     </header>
   );
