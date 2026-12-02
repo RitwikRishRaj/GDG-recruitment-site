@@ -17,8 +17,8 @@ npm run dev                  # http://localhost:3000
 
 Checks: `npm run lint`, `npm run typecheck`, `npm test`, `npm run build` (writes the site to `out/`).
 
-## Deploy (Cloudflare Pages)
+## Deploy (Vercel)
 
-1. Connect the repo (Workers Builds). Root directory: `applicant`. Build command: `npm run build`. Deploy command: `npx wrangler deploy` (reads `wrangler.toml`; its `name` must match the Cloudflare project name).
-2. Add `NEXT_PUBLIC_APPLY_URL` (the Airtable form link) under **Settings → Build → Variables and secrets** (build variables, not runtime ones).
+1. Import the repo in Vercel and set **Root Directory** to `applicant`. Framework preset: Next.js; the defaults are fine.
+2. Add `NEXT_PUBLIC_APPLY_URL` (the Airtable form link) under **Settings → Environment Variables** for Production and Preview.
    It is baked in at build time, so redeploy after changing it. The build fails if it is missing.

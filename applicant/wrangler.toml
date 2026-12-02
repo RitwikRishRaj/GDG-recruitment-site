@@ -1,8 +1,0 @@
-# Cloudflare Workers static assets: `npx wrangler deploy` uploads the exported site in out/ (built by `npm run build`).
-# `name` must match the project name in the Cloudflare dashboard.
-name = "gdg-recruitment-site"
-compatibility_date = "2026-12-01"
-
-[assets]
-directory = "./out"
-not_found_handling = "404-page"
