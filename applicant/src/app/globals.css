@@ -324,10 +324,6 @@ html { background: #f3f4f6; }
 .rec-sheet ul { margin: 0; padding: 0; list-style: none; }
 .rec-sheet-head { display: flex; align-items: center; gap: 10px; }
 .rec-sheet h3 { margin: 0; font-family: Outfit, "Segoe UI", system-ui, sans-serif; font-size: 1.05rem; font-weight: 700; letter-spacing: -.035em; line-height: 1.1; }
-.rec-sheet-pick { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin: 0; }
-.rec-sheet-pick .study-mono { display: inline-flex; align-items: center; gap: 5px; margin-right: 2px; color: var(--ink); font-size: .62rem; }
-.rec-sheet-pick .study-mono::before { width: 7px; height: 7px; border-radius: 50%; background: var(--red); content: ""; }
-.rec-sheet-hot { padding: 2px 8px; border: 1.5px solid var(--ink); border-radius: 999px; background: var(--yellow); box-shadow: 2px 2px 0 var(--red); color: var(--on-yellow); font-family: "JetBrains Mono", ui-monospace, monospace; font-size: .62rem; font-weight: 500; }
 .rec-sheet-logos { display: grid; grid-template-columns: repeat(auto-fill, minmax(56px, 1fr)); gap: 8px 4px; }
 .rec-sheet-logos li { display: flex; min-width: 0; flex-direction: column; align-items: center; gap: 4px; color: var(--muted); font-family: "JetBrains Mono", ui-monospace, monospace; font-size: .54rem; line-height: 1.15; text-align: center; }
 .rec-sheet-tile { display: grid; width: 36px; height: 36px; place-items: center; border: 1.5px solid var(--ink); border-radius: 10px; background: var(--surface); box-shadow: 0 2px 0 var(--ink); }
@@ -336,11 +332,8 @@ html { background: #f3f4f6; }
 .rec-sheet-textchip span { display: grid; height: 36px; place-items: center; border: 1.5px solid var(--ink); border-radius: 10px; background: var(--highlight); box-shadow: 0 2px 0 var(--ink); color: var(--ink); font-size: .7rem; font-weight: 500; }
 .rec-sheet-chips { display: flex; flex-wrap: wrap; gap: 4px; }
 .rec-sheet-chips li { padding: 2px 7px; border: 1.5px solid var(--ink); border-radius: 999px; background: var(--surface); color: var(--ink); font-family: "JetBrains Mono", ui-monospace, monospace; font-size: .6rem; white-space: nowrap; }
-.rec-sheet-link { margin-top: auto; padding-top: 8px; border-top: 1.5px dashed var(--ink); font-family: Outfit, "Segoe UI", system-ui, sans-serif; font-size: .9rem; font-weight: 700; text-decoration: none; }
-.rec-sheet-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 @media (prefers-color-scheme: dark) { .study-site:not([data-theme="light"]) .rec-sheet-logo.is-dark { fill: var(--ink); } }
 .study-site[data-theme="dark"] .rec-sheet-logo.is-dark { fill: var(--ink); }
-.rec-steps { margin: 0; padding: 0 0 6px; list-style: none; }
 .rec-important { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 20px 32px; }
 .rec-faq { display: flex; flex-direction: column; gap: 18px; }
 .rec-q { margin: 0; font-family: Outfit, "Segoe UI", system-ui, sans-serif; font-size: 1.2rem; font-weight: 700; letter-spacing: -.02em; line-height: 1.25; }

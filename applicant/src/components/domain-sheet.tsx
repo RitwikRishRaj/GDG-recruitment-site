@@ -2,7 +2,6 @@
 // Rendered as the content of one Frosted Folder Lookbook print; --ffl-tint comes from its folder.
 import Image from "next/image";
 import * as icons from "simple-icons";
-import { applyUrl } from "@/content/apply";
 import type { Domain, Tool } from "@/content/recruitment";
 
 const bySlug = new Map(Object.values(icons).map((i) => [i.slug, i]));
@@ -33,12 +32,6 @@ export function DomainSheet({ domain }: { domain: Domain }) {
       <div className="rec-sheet-head">
         <h3>{domain.name}</h3>
       </div>
-      {domain.specialisations && (
-        <p className="rec-sheet-pick">
-          <span className="study-mono">Pick one</span>
-          {domain.specialisations.map((s) => <span key={s} className="rec-sheet-hot">{s}</span>)}
-        </p>
-      )}
       <ul className="rec-sheet-logos" aria-label="Tools">
         {domain.logos.map((t) =>
           t.si || t.devicon ? (
@@ -51,7 +44,6 @@ export function DomainSheet({ domain }: { domain: Domain }) {
       <ul className="rec-sheet-chips" aria-label="Words you’ll hear">
         {domain.jargon.map((j) => <li key={j}>{j}</li>)}
       </ul>
-      <a className="rec-sheet-link" href={applyUrl} target="_blank" rel="noopener noreferrer">Apply<span className="sr-only"> for {domain.name}</span> →</a>
     </div>
   );
 }

@@ -53,7 +53,7 @@ const ASPECT = 0.75
 const SPINE = 0.07
 const TAB_H = 28
 // shortcut: one fixed print height sized for the domain cards' content; raise it if a card gets more logos or chips.
-const PRINT_H = 370
+const PRINT_H = 344
 const clamp01 = (v: number) => (v < 0 ? 0 : v > 1 ? 1 : v)
 
 /* Blank pages that stay in the folder: centre offset, size (fractions of the folder) and angle. */

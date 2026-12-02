@@ -6,7 +6,7 @@ import { DeadlineCountdown } from "@/components/deadline-countdown";
 import { DomainSheet } from "@/components/domain-sheet";
 import { FrostedFolderLookbook } from "@/components/ui/frosted-folder-lookbook";
 import { applyUrl } from "@/content/apply";
-import { contact, deadline, domains, faq, folders, hero, important, process } from "@/content/recruitment";
+import { contact, deadline, domains, faq, folders, hero, important } from "@/content/recruitment";
 
 export default function HomePage() {
   return (
@@ -26,7 +26,7 @@ export default function HomePage() {
                 {hero.tagline.map((word) => <span key={word}>{word}</span>)}
               </div>
             </div>
-            <p className="study-lead">{hero.lead}</p>
+            {hero.lead.map((t) => <p key={t} className="study-lead">{t}</p>)}
             <div className="study-actions">
               <div className="study-cta-block">
                 <div className="study-notice"><span className="study-bang" aria-hidden="true">!</span><p>{hero.notice}</p></div>
@@ -57,19 +57,6 @@ export default function HomePage() {
                 }),
               }))}
             />
-          </section>
-
-          <section id="process" aria-labelledby="process-title">
-            <div className="study-section-title"><span className="study-mono">How it works</span><h2 id="process-title">Two steps. That’s it.</h2></div>
-            <ol className="study-steps rec-steps">
-              {process.map((step, i) => (
-                <li key={step.title} className={`study-step ${i === 0 ? "study-step-one" : ""}`} data-tint={i === 0 ? undefined : "green"}>
-                  <div className="study-step-head"><span className="study-num" aria-hidden="true">{i + 1}</span><h3>{step.title}</h3></div>
-                  <span className="study-mono">{step.when}</span>
-                  <p>{step.body}</p>
-                </li>
-              ))}
-            </ol>
           </section>
 
           <section className="study-important rec-important" aria-labelledby="important-title">

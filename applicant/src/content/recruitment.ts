@@ -12,8 +12,13 @@ export const hero = {
   title: "Core Team Recruitment",
   year: "2026",
   tagline: ["LEARN.", "BUILD.", "LEAD."],
-  lead: "We’re looking for students who want to run events, ship projects and teach others. Pick the domain you’re into, tell us why, and we’ll take it from there.",
-  notice: "One application per KIIT email. Choose a first domain and, if you like, a second one.",
+  lead: [
+    "GDG On Campus KIIT is a student-led developer community focused on technology, innovation, and collaborative learning. Through workshops, hackathons, speaker sessions, and community initiatives, we aim to create opportunities for students to learn, build, and grow together.",
+    "The recruitment process will involve application screening, interviews, and a probation period for selected candidates. Further details regarding the selection process, probation, and implementation will be communicated during recruitment.",
+    "We welcome students who are passionate about learning, collaboration, and contributing to the community. Whether you bring existing skills or a willingness to learn, we encourage you to apply and be a part of GDG KIIT.",
+    "Join us in building, learning, and growing together!",
+  ],
+  notice: "Choose a first domain and, if you like, a second one.",
 };
 
 // TODO: replace with the real contact link before launch.
@@ -31,8 +36,6 @@ export type Tool = { name: string; si?: string; devicon?: string };
 export type Domain = {
   id: string;
   name: string;
-  // Non-empty → applicants picking this domain must choose one of these.
-  specialisations?: string[];
   logos: Tool[];
   jargon: string[];
   description: string;
@@ -44,8 +47,8 @@ export type Domain = {
 // Home page folders (Frosted Folder Lookbook covers, side by side); domain ids must each appear exactly once
 // (checked in application.test.ts). A folder holds at most 4 domains. tint = site colour token name.
 export const folders: { id: string; title: string; subtitle: string; footer: string; wordmark: string; tint: "blue" | "green" | "yellow" | "red"; domains: string[] }[] = [
-  { id: "development", title: "Development", subtitle: "Build what people use", footer: "Core team 2026", wordmark: "DEV", tint: "blue", domains: ["webdev", "android", "flutter", "systems"] },
-  { id: "core-tech", title: "Core Tech", subtitle: "Infrastructure, AI and security", footer: "Core team 2026", wordmark: "CORE", tint: "green", domains: ["cloud", "aiml", "cybersecurity"] },
+  { id: "development", title: "Development", subtitle: "Build what people use", footer: "Core team 2026", wordmark: "DEV", tint: "blue", domains: ["webdev", "android", "flutter"] },
+  { id: "core-tech", title: "Core Tech", subtitle: "Infrastructure, AI, security and systems", footer: "Core team 2026", wordmark: "CORE", tint: "green", domains: ["cloud", "aiml", "cybersecurity", "systems"] },
   { id: "creative-growth", title: "Creative & Growth", subtitle: "Tell the story, grow the chapter", footer: "Core team 2026", wordmark: "CRAFT", tint: "yellow", domains: ["content", "growth", "design", "broadcasting"] },
 ];
 
@@ -66,7 +69,6 @@ export const domains: Domain[] = [
   {
     id: "broadcasting",
     name: "Broadcasting",
-    specialisations: ["Video Editing", "Camerawork"],
     description: "Shoot and cut the videos that show what the chapter does.",
     youllDo: ["Film events, talks and behind-the-scenes", "Edit reels, recaps and promos"],
     skills: ["A camera or phone you know well", "Premiere Pro, DaVinci or CapCut", "An eye for pacing"],
@@ -127,7 +129,6 @@ export const domains: Domain[] = [
   {
     id: "growth",
     name: "Growth",
-    specialisations: ["Sponsorships", "Marketing"],
     description: "Bring in sponsors and participants, and keep the community growing.",
     youllDo: ["Pitch and manage sponsors and partners", "Plan and run campaigns that promote events"],
     skills: ["Communication", "Organising people", "Initiative"],
@@ -147,7 +148,7 @@ export const domains: Domain[] = [
   },
   {
     id: "systems",
-    name: "Systems Development",
+    name: "Systems",
     description: "Work close to the metal: operating systems, networking, compilers and performance.",
     youllDo: ["Run sessions on OS, networking and low-level programming", "Build tooling and infrastructure for club projects"],
     skills: ["C, C++, Rust or Go", "OS and computer architecture basics", "Git"],
@@ -167,29 +168,20 @@ export const domains: Domain[] = [
   },
 ];
 
-export const process = [
-  {
-    title: "Apply",
-    when: "Now – 11 Dec",
-    body: "Fill in the form, pick up to two domains and tell us why. It takes about 10 minutes.",
-  },
-  {
-    title: "Results",
-    when: "12 – 13 Dec",
-    body: "Results are announced on the Results page and by email to your KIIT address.",
-  },
-];
+export const results = {
+  body: "Results will be announced on our social handles and communicated via email.",
+};
 
 export const important = [
   "Applications close on 11 December 2026 at 11:59 PM IST. Late entries are not accepted.",
-  "Use your KIIT email. Only one application per email is recorded.",
+  "Offline interviews are on 12–13 December.",
   "You can’t edit an application after submitting it, so check your answers first.",
 ];
 
 export const faq = [
   {
     q: "Who can apply?",
-    a: "Any KIIT student with a KIIT email address, from any year or branch.",
+    a: "Any KIIT student, from any year or branch.",
   },
   {
     q: "Can I apply for more than one domain?",
@@ -201,10 +193,10 @@ export const faq = [
   },
   {
     q: "I made a mistake in my application. What now?",
-    a: "Applications can’t be edited after you submit. Contact us with your KIIT email and we’ll sort it out.",
+    a: "Applications can’t be edited after you submit. Contact us and we’ll sort it out.",
   },
   {
     q: "When will I hear back?",
-    a: "Results are announced on 12–13 December on the Results page and by email.",
+    a: "Offline interviews are on 12–13 December. Results will be announced on our social handles and communicated via email.",
   },
 ];
