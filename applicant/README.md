@@ -5,7 +5,7 @@ Static recruitment site (Next.js 16 static export, React 19, Tailwind v4). Every
 ## Edit content
 
 Everything editable is in **`src/content/recruitment.ts`**: the deadline, hero copy, domains, folders, process dates,
-important dates, FAQ and contact link. Before launch set `contact.href` (still a placeholder) and each domain's `lead`.
+important dates, FAQ and contact link. Before launch set each domain's `lead`.
 
 ## Local setup
 

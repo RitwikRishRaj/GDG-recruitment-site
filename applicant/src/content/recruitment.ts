@@ -21,12 +21,11 @@ export const hero = {
   notice: "Choose a first domain and, if you like, a second one.",
 };
 
-// TODO: replace with the real contact link before launch.
 export const contact = {
   heading: "Questions? Message us.",
   body: "Reach the GDG on Campus KIIT organisers and we’ll get back to you.",
   label: "Contact us",
-  href: "mailto:replace-me@example.com",
+  href: "mailto:gdgkiit@gmail.com",
 };
 
 // si = simple-icons slug; devicon = file in public/logos (devicon 2.18 for brands simple-icons dropped; capcut.svg from Wikimedia Commons File:Capcut-icon.svg);
