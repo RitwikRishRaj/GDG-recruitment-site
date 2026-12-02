@@ -88,7 +88,7 @@ export const domains: Domain[] = [
   },
   {
     id: "content",
-    name: "Content",
+    name: "Content Writing",
     description: "Write the posts, scripts and announcements that get people to show up.",
     youllDo: ["Write social posts and event copy", "Script reels and recap blogs"],
     skills: ["Clear writing", "Social media sense", "Meeting deadlines"],
